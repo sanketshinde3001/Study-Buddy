@@ -14,4 +14,4 @@
     }
   },
   "postCreateCommand": "npm install"
-}
+} 
